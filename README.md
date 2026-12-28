@@ -1,3 +1,12 @@
+## Android Developer Challenge
+This project was entered into the Android Developer Challenge.
+
+**It was a 2020 contest concept. It was not implemented.**
+
+![Android Developer Challenge Promo](demo/promo.png)
+
+![Android Developer Challenge - Cover Letter](doc/Android%20Dev%20Challenge%20-%20Cover%20Letter.pdf)
+
 # Fishing License Assistant
 [![Build Status](https://travis-ci.org/ericharlow/fishLicenseAssistant.svg?branch=master)](https://travis-ci.org/ericharlow/fishLicenseAssistant)
 [![codecov](https://codecov.io/gh/ericharlow/fishLicenseAssistant/branch/master/graph/badge.svg)](https://codecov.io/gh/ericharlow/fishLicenseAssistant)
@@ -17,15 +26,6 @@ Then the app will attempt to fill out the needed info on the states website.
 If any additional info is needed, the app will ask a few additional questions to gather more information and try again.
 
 ## Live Demo
-Click this link below to try out a hosted version of the app
+This link below is a hosted version of the placeholder version of the app.
 
 <https://appetize.io/embed/wb152rhfzh5gb1mmvyxuw218t4?device=nexus5&scale=75&orientation=portrait&osVersion=8.1>
-
-
-## Android Developer Challenge
-This project was entered into the Android Developer Challenge.
-
-![Android Developer Challenge Promo](demo/promo.png)
-
-![Android Developer Challenge - Cover Letter](doc/Android%20Dev%20Challenge%20-%20Cover%20Letter.pdf)
-
